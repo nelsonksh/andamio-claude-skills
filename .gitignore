@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+wallets/
+logs/
+reference/andamio-openapi.json
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+node_modules/
+.claude/scheduled_tasks.lock

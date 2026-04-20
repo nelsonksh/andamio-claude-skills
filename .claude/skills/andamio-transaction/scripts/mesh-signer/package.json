@@ -1,0 +1,17 @@
+{
+  "name": "andamio-mesh-signer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Fallback TX signer using MeshJS. Accepts unsigned CBOR hex + a cardano-cli-style payment skey and returns signed CBOR hex. Used when the Python/pycardano signer can't produce a valid witness set (e.g. multisig / native-script contexts).",
+  "type": "module",
+  "scripts": {
+    "sign": "tsx sign.ts"
+  },
+  "dependencies": {
+    "@meshsdk/core": "1.9.0-beta.102"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}
